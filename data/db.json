@@ -1,5 +1,5 @@
 {
-  "nextOrderId": 1009,
+  "nextOrderId": 1010,
   "nextSettlementId": 505,
   "products": [
     {
@@ -10,7 +10,7 @@
       "unit": "bag",
       "hsn": "1006",
       "price": 640,
-      "stock": 18,
+      "stock": 12,
       "reserved": 2,
       "reorderLevel": 10
     },
@@ -22,7 +22,7 @@
       "unit": "pkt",
       "hsn": "0713",
       "price": 165,
-      "stock": 28,
+      "stock": 20,
       "reserved": 0,
       "reorderLevel": 15
     },
@@ -449,6 +449,37 @@
       "discount": 0,
       "tax": 90,
       "total": 590
+    },
+    {
+      "id": 1009,
+      "date": "29/11/2026",
+      "customer": "Priya Nair",
+      "customerId": 3,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 1,
+          "sku": "GRN-001",
+          "name": "Indrayani Basmati Rice 5kg",
+          "hsn": "1006",
+          "price": 640,
+          "qty": 6
+        },
+        {
+          "id": 2,
+          "sku": "GRN-002",
+          "name": "Unpolished Toor Dal 1kg",
+          "hsn": "0713",
+          "price": 165,
+          "qty": 8
+        }
+      ],
+      "coupon": "WHOLESALE15",
+      "subtotal": 5160,
+      "discount": 400,
+      "tax": 238,
+      "total": 4998
     }
   ],
   "settlements": [
@@ -490,6 +521,11 @@
     }
   ],
   "auditLog": [
+    {
+      "ts": "2026-11-29T06:56:31.938Z",
+      "action": "ORDER_CREATED",
+      "details": "Order #1009 (Priya Nair) ₹4998.00"
+    },
     {
       "ts": "2022-03-15T14:22:10.000Z",
       "action": "ORDER_CREATED",
